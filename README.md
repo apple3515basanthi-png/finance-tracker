@@ -1,2 +1,4 @@
 # finance-tracker
-This is abt finance .You can track your finance everyday.
+This is abt finance .
+<br>
+You can track your finance everyday.
